@@ -1,0 +1,122 @@
+<header class="site-header" id="siteHeader">
+  <div class="top-bar">
+    <div class="container top-bar__inner">
+      <div class="top-bar__info">
+        <span class="top-bar__badge">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true">
+            <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 0 1 0-5 2.5 2.5 0 0 1 0 5z"/>
+          </svg>
+          <span>{{CITY}} - شمال الرياض للشركات والأفراد والفلل والقصور</span>
+        </span>
+        <span class="top-bar__sep" aria-hidden="true">|</span>
+        <span class="top-bar__feature">{{FREE_INSPECTION_TEXT}}</span>
+      </div>
+      <div class="top-bar__actions">
+        <a href="tel:{{PHONE}}" class="top-bar__phone" aria-label="اتصل بنا على {{PHONE}}">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true">
+            <path d="M6.62 10.79a15.053 15.053 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z"/>
+          </svg>
+          <span dir="ltr">{{PHONE}}</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="main-header">
+    <div class="container main-header__inner">
+      <a href="/" class="brand-logo" aria-label="{{BUSINESS_NAME}}">
+        <img
+          src="{{LOGO}}"
+          alt="شعار {{BUSINESS_NAME}}"
+          width="52"
+          height="52"
+          loading="eager"
+          decoding="async"
+        >
+        <div class="brand-logo__text">
+          <strong class="brand-logo__title">{{SHORT_NAME}}</strong>
+          <span class="brand-logo__sub">أعمال السكريت والزجاج والألمنيوم بالرياض</span>
+        </div>
+      </a>
+
+      <button
+        type="button"
+        id="menuToggle"
+        class="menu-toggle"
+        aria-label="فتح قائمة التنقل"
+        aria-expanded="false"
+        aria-controls="mainNav"
+      >
+        <span class="menu-toggle__bar"></span>
+        <span class="menu-toggle__bar"></span>
+        <span class="menu-toggle__bar"></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="القائمة الرئيسية">
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="/" class="nav-link">الرئيسية</a>
+          </li>
+
+          <li class="nav-item nav-item--has-dropdown">
+            <button
+              type="button"
+              class="nav-dropdown-toggle"
+              aria-expanded="false"
+              aria-controls="servicesDropdown"
+            >
+              <span>خدماتنا</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <ul class="nav-dropdown" id="servicesDropdown">
+              <li><a href="/securit-facades/" class="dropdown-link">تركيب واجهات سكريت وزجاج</a></li>
+              <li><a href="/stair-railings/" class="dropdown-link">تركيب درابزين درج</a></li>
+              <li><a href="/aluminum-doors/" class="dropdown-link">تفصيل وتركيب أبواب ألمنيوم وزجاج</a></li>
+              <li><a href="/aluminum-windows/" class="dropdown-link">تفصيل وتركيب درايش زجاج وألمنيوم</a></li>
+              <li><a href="/office-partitions/" class="dropdown-link">تفصيل وتركيب قواطع مكاتب حسب الطلب</a></li>
+              <li><a href="/glass-offices/" class="dropdown-link">تفصيل وتركيب مكاتب زجاجية</a></li>
+              <li><a href="/custom-mirrors/" class="dropdown-link">تفصيل وتركيب مرايا حسب الطلب</a></li>
+              <li><a href="/shower-enclosures/" class="dropdown-link">تركيب شورات كباين حمامات</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item">
+            <a href="/securit-facades/" class="nav-link">واجهات سكريت</a>
+          </li>
+          <li class="nav-item">
+            <a href="/office-partitions/" class="nav-link">قواطع مكاتب</a>
+          </li>
+          <li class="nav-item">
+            <a href="/aluminum-doors/" class="nav-link">أبواب وألمنيوم</a>
+          </li>
+          <li class="nav-item">
+            <a href="/about/" class="nav-link">من نحن</a>
+          </li>
+          <li class="nav-item">
+            <a href="/contact/" class="nav-link">اتصل بنا</a>
+          </li>
+        </ul>
+
+        <div class="nav-cta-mobile">
+          <a href="tel:{{PHONE}}" class="btn btn--primary btn--full">
+            اتصل الآن: <span dir="ltr">{{PHONE}}</span>
+          </a>
+          <a href="{{WHATSAPP_URL}}" target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp btn--full">
+            تواصل واتساب مباشر
+          </a>
+        </div>
+      </nav>
+
+      <div class="header-cta">
+        <a href="tel:{{PHONE}}" class="btn btn--accent btn--sm" aria-label="اتصل الآن {{PHONE}}">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+            <path d="M6.62 10.79a15.053 15.053 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z"/>
+          </svg>
+          <span dir="ltr">{{PHONE}}</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</header>
