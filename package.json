@@ -1,0 +1,13 @@
+{
+  "name": "fursan-riyadh-glass-aluminum",
+  "version": "1.0.0",
+  "private": true,
+  "description": "الموقع الرسمي لمؤسسة فرسان الرياض لتنفيذ أعمال الزجاج والألمنيوم والسكريت بالرياض",
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "build": "node scripts/build.js"
+  }
+}
