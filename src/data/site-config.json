@@ -1,0 +1,95 @@
+{
+  "businessName": "مؤسسة فرسان الرياض لتنفيذ أعمال الزجاج والألمنيوم",
+  "shortName": "مؤسسة فرسان الرياض",
+  "city": "الرياض",
+  "targetAreas": "شمال الرياض للشركات والأفراد والفلل والقصور (الملقا، النرجس، الياسمين، حطين، العقيق، الصحافة، القيروان، العارض، النخيل، العليا، السليمانية)",
+  "description": "تفصيل وتركيب جميع أعمال واجهات السكريت والزجاج وقواطع المكاتب والمكاتب الزجاجية وأبواب ونوافذ ودرايش الزجاج والألمنيوم ودرابزين الدرج والمرايات الكبيرة والصغيرة وكباين شاور حمام",
+  "phone": "0546239309",
+  "phoneInternational": "966546239309",
+  "whatsappNumber": "966546239309",
+  "whatsappDefaultMessage": "السلام عليكم، جيتك من قوقل لطلب خدمة ",
+  "freeInspection": true,
+  "freeInspectionText": "معاينة وتسعير مجاني نصل لمكانك",
+  "warranty": "ضمان تنفيذ معتمد على كافة أعمال السكريت والزجاج والألمنيوم",
+  "features": [
+    "خبرة طويلة في مجالنا",
+    "اختصاص وفريق عمل متكامل",
+    "جودة مواد مستخدمة",
+    "نظافة المكان أثناء التنفيذ وبعده",
+    "أسعار منافسة ومناسبة",
+    "سرعة إنجاز ودقة تنفيذ",
+    "مصداقية ووضوح تعامل",
+    "معاينة وتسعير مجاني نصل لمكانك"
+  ],
+  "domain": "https://fursan-riyadh.pages.dev",
+  "logo": "/images/logo-fursan-riyadh_result.webp",
+  "ogImage": "logo-fursan-riyadh.jpeg",
+  "themeColor": "#075985",
+  "googleAds": {
+    "conversionId": "",
+    "labels": {
+      "call": "",
+      "whatsapp": "",
+      "form_whatsapp": ""
+    }
+  },
+  "developer": {
+    "name": "مؤسسة mix للمواقع والإعلانات",
+    "whatsappNumber": "966578539687",
+    "whatsappMessage": "السلام عليكم، أرغب في الاستفسار عن تصميم وتطوير موقع إلكتروني برمجي وربطه بإعلانات قوقل."
+  },
+  "excludedPhones": [
+    "966578539687",
+    "0578539687"
+  ],
+  "services": [
+    {
+      "id": "securit-facades",
+      "title": "تركيب واجهات سكريت وزجاج",
+      "shortTitle": "واجهات سكريت وزجاج",
+      "url": "/securit-facades/"
+    },
+    {
+      "id": "stair-railings",
+      "title": "تركيب درابزين درج",
+      "shortTitle": "درابزين درج",
+      "url": "/stair-railings/"
+    },
+    {
+      "id": "aluminum-doors",
+      "title": "تفصيل وتركيب أبواب ألمنيوم وزجاج",
+      "shortTitle": "أبواب ألمنيوم وزجاج",
+      "url": "/aluminum-doors/"
+    },
+    {
+      "id": "aluminum-windows",
+      "title": "تفصيل وتركيب درايش زجاج وألمنيوم",
+      "shortTitle": "درايش زجاج وألمنيوم",
+      "url": "/aluminum-windows/"
+    },
+    {
+      "id": "office-partitions",
+      "title": "تفصيل وتركيب قواطع مكاتب حسب الطلب",
+      "shortTitle": "قواطع مكاتب",
+      "url": "/office-partitions/"
+    },
+    {
+      "id": "glass-offices",
+      "title": "تفصيل وتركيب مكاتب زجاجية",
+      "shortTitle": "مكاتب زجاجية",
+      "url": "/glass-offices/"
+    },
+    {
+      "id": "custom-mirrors",
+      "title": "تفصيل وتركيب مرايا حسب الطلب",
+      "shortTitle": "مرايا حسب الطلب",
+      "url": "/custom-mirrors/"
+    },
+    {
+      "id": "shower-enclosures",
+      "title": "تركيب شورات كباين حمامات",
+      "shortTitle": "كباين شاور حمامات",
+      "url": "/shower-enclosures/"
+    }
+  ]
+}
